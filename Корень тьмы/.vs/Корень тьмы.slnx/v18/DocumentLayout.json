@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\weapon\\active weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon\\active weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\weapon\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon\\sword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\weapon\\sword visual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\weapon\\sword visual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\gameinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\wolf\\enemy ai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\wolf\\enemy ai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\\u0438\u0433\u0440\u0430\\\u043A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\assets\\scripts\\player\\playervisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playervisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sword Visual.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Sword Visual.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon\\Sword Visual.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Sword Visual.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon\\Sword Visual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T19:08:30.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sword.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Sword.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon\\Sword.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Sword.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon\\Sword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:59:03.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Active Weapon.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Active Weapon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Weapon\\Active Weapon.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Weapon\\Active Weapon.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Weapon\\Active Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:56:11.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Player\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\Player.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Player\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:25:29.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Utils.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Utils.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Utils.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Utils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T08:18:14.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemy AI.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Wolf\\Enemy AI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Wolf\\Enemy AI.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Wolf\\Enemy AI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Wolf\\Enemy AI.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:52:30.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlayerVisual.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Player\\PlayerVisual.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerVisual.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\Player\\PlayerVisual.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerVisual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T18:25:45.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameInput.cs",
+              "DocumentMoniker": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\GameInput.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameInput.cs",
+              "ToolTip": "C:\\\u0438\u0433\u0440\u0430\\\u041A\u043E\u0440\u0435\u043D\u044C \u0442\u044C\u043C\u044B\\Assets\\Scripts\\GameInput.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:15:16.522Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
